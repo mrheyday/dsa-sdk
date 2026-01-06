@@ -36,13 +36,13 @@
     "html-webpack-plugin": "^4.2.0",
     "prettier": "^2.0.5",
     "prettier-webpack-plugin": "^1.2.0",
-    "web3": "^1.2.8",
+    "web3": "^4.16.0",
     "webpack": "^4.42.1",
     "webpack-cli": "^3.3.11",
-    "webpack-dev-server": "^3.11.0"
+    "webpack-dev-server": "^5.2.1"
   },
   "dependencies": {
-    "axios": "^0.19.2",
+    "axios": "^0.30.2",
     "semver": "^7.3.2"
   }
 }
